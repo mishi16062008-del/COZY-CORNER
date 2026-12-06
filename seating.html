@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seating Plan | The Cozy Corner Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="index.html" class="logo"><span class="logo-icon">&#9749;</span><span>The Cozy Corner Cafe</span></a>
+    <div class="nav-right"><nav><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="index.html#about">About</a></li><li><a href="menu.html">Menu</a></li><li><a href="seating.html" class="active">Seating</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <a href="contact.html" class="btn-book">Book a Table</a></div>
+  </header>
+
+  <main class="page-container wide">
+    
+
+    <div class="page-title-block">
+      <h1>Seating Plan</h1>
+      <p>Choose your ideal spot—whether you prefer a quiet indoor nook or an open-air evening breeze.</p>
+    </div>
+
+    
+    <div class="floor-plan" aria-label="Floor plan">
+      <div class="zone z-window">Window seats<small>2 guests</small></div>
+      <div class="zone z-bar">Espresso bar<small>1&ndash;2 guests</small></div>
+      <div class="zone z-corner">Private corners<small>up to 6</small></div>
+      <div class="zone z-study">Study tables<small>up to 4</small></div>
+      <div class="zone z-door">Entrance</div>
+      <div class="zone z-garden">Garden view<small>open air</small></div>
+      <div class="zone z-pergola">Pergola lounge<small>open air</small></div>
+      <div class="zone z-roof">Rooftop tables<small>after sunset</small></div>
+    </div>
+
+    <!-- INDOOR SEATING ACCORDION -->
+    <details class="category-accordion" open>
+      <summary>
+        <div class="summary-left">
+          <img class="category-thumb" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=500&q=80" alt="Indoor Cafe Seating" />
+          <div class="category-title-group">
+            <h2>Indoor</h2>
+            <span>Climate-controlled cozy tables &amp; private booths</span>
+          </div>
+        </div>
+        <span class="toggle-icon">+</span>
+      </summary>
+
+      <div class="accordion-content">
+        <div class="items-grid">
+          <div class="item-card">
+            <div class="item-header">
+              <h3>Window Seat</h3>
+              <span class="item-price">PKR 500</span>
+            </div>
+            <p class="item-desc">A cozy two-seater table right beside our floor-to-ceiling glass window with natural daylight and a lively street view.</p>
+            <span class="item-tag">2 Guests &bull; Power Outlet</span>
+          </div>
+
+          <div class="item-card">
+            <div class="item-header">
+              <h3>Private Corner</h3>
+              <span class="item-price">PKR 1,500</span>
+            </div>
+            <p class="item-desc">A quiet, cushioned lounge booth tucked away in our peaceful wing—ideal for family gatherings and special celebrations.</p>
+            <span class="item-tag">Up to 6 Guests &bull; Quiet Zone</span>
+          </div>
+
+          <div class="item-card">
+            <div class="item-header">
+              <h3>Espresso Bar Counter</h3>
+              <span class="item-price">PKR 400</span>
+            </div>
+            <p class="item-desc">High-top oak seating facing our brew bar where you can watch our baristas craft pour-overs and latte art up close.</p>
+            <span class="item-tag">1–2 Guests &bull; Solo Friendly</span>
+          </div>
+
+          <div class="item-card">
+            <div class="item-header">
+              <h3>Study &amp; Lounge Table</h3>
+              <span class="item-price">PKR 700</span>
+            </div>
+            <p class="item-desc">Spacious warm-lit wooden table equipped with dedicated charging ports and high-speed Wi-Fi for work or study sessions.</p>
+            <span class="item-tag">Up to 4 Guests &bull; Work Friendly</span>
+          </div>
+        </div>
+      </div>
+    </details>
+
+    <!-- OUTDOOR SEATING ACCORDION -->
+    <details class="category-accordion" open>
+      <summary>
+        <div class="summary-left">
+          <img class="category-thumb" src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=500&q=80" alt="Outdoor Garden Seating" />
+          <div class="category-title-group">
+            <h2>Outdoor</h2>
+            <span>Fresh greenery patio &amp; open-sky rooftop terrace</span>
+          </div>
+        </div>
+        <span class="toggle-icon">+</span>
+      </summary>
+
+      <div class="accordion-content">
+        <div class="items-grid">
+          <div class="item-card">
+            <div class="item-header">
+              <h3>Garden View</h3>
+              <span class="item-price">PKR 800</span>
+            </div>
+            <p class="item-desc">Relax among lush potted plants, hanging fairy lights, and fresh greenery in our shaded courtyard patio.</p>
+            <span class="item-tag">Up to 4 Guests &bull; Pet Friendly</span>
+          </div>
+
+          <div class="item-card">
+            <div class="item-header">
+              <h3>Rooftop Table</h3>
+              <span class="item-price">PKR 1,200</span>
+            </div>
+            <p class="item-desc">Enjoy the open sky, evening breeze, and warm ambient lantern lighting overlooking the city lights.</p>
+            <span class="item-tag">Up to 4 Guests &bull; Sunset View</span>
+          </div>
+
+          <div class="item-card">
+            <div class="item-header">
+              <h3>Pergola Lounge Deck</h3>
+              <span class="item-price">PKR 1,800</span>
+            </div>
+            <p class="item-desc">Semi-covered outdoor sofa seating under a wooden vine pergola—perfect for relaxed weekend evenings with friends.</p>
+            <span class="item-tag">Up to 6 Guests &bull; Evening Special</span>
+          </div>
+        </div>
+      </div>
+    </details>
+  </main>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div><h4>The Cozy Corner Cafe</h4><p>Handcrafted coffee, fresh bakes and unhurried afternoons in the heart of Faisalabad.</p></div>
+      <div><h4>Explore</h4><p><a href="index.html">Home</a><br><a href="menu.html">Menu</a><br><a href="seating.html">Seating Plan</a><br><a href="contact.html">Contact</a></p></div>
+      <div><h4>Visit</h4><p>Susan Road, Madina Town, Faisalabad<br>Daily 8 AM &ndash; 12 AM</p></div>
+    </div>
+    <p class="copy">&copy; 2026 The Cozy Corner Cafe. All rights reserved.</p>
+  </footer>
+</body>
+</html>

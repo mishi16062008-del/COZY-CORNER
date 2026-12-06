@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | The Cozy Corner Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo"><span class="logo-icon">&#9749;</span><span>The Cozy Corner Cafe</span></a>
+    <div class="nav-right"><nav><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="index.html#about">About</a></li><li><a href="menu.html">Menu</a></li><li><a href="seating.html">Seating</a></li><li><a href="contact.html" class="active">Contact</a></li></ul></nav>
+    <a href="contact.html" class="btn-book">Book a Table</a></div>
+  </header>
+  <main class="page-container wide">
+    <div class="page-title-block">
+      <h1>Contact &amp; Reservations</h1>
+      <p>Ask a question, plan a get-together or reserve a table. We usually reply within a few hours.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-form-box">
+        <h3>Send us a message</h3>
+        <p class="form-subtitle">Fields marked with * are required.</p>
+        <form action="#" method="post">
+          <div class="form-row">
+            <div class="form-field"><label for="name">Full name *</label><input id="name" name="name" type="text" placeholder="Your name" required /></div>
+            <div class="form-field"><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" placeholder="+92 300 0000000" required /></div>
+          </div>
+          <div class="form-row">
+            <div class="form-field"><label for="email">Email *</label><input id="email" name="email" type="email" placeholder="you@example.com" required /></div>
+            <div class="form-field"><label for="guests">Number of guests</label><input id="guests" name="guests" type="number" min="1" max="20" placeholder="2" /></div>
+          </div>
+          <div class="form-row">
+            <div class="form-field"><label for="date">Date</label><input id="date" name="date" type="date" /></div>
+            <div class="form-field"><label for="zone">Preferred seating</label><select id="zone" name="zone"><option>No preference</option><option>Indoor - Window Seat</option><option>Indoor - Private Corner</option><option>Indoor - Espresso Bar</option><option>Indoor - Study Table</option><option>Outdoor - Garden View</option><option>Outdoor - Rooftop Table</option><option>Outdoor - Pergola Lounge</option></select></div>
+          </div>
+          <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" placeholder="Any special request, celebration or question..."></textarea></div>
+          <button type="submit" class="btn-submit">Send Message</button>
+        </form>
+      </div>
+      <div class="contact-sidebar">
+        <div class="contact-info-grid">
+          <div class="info-card"><div class="info-icon">&#128205;</div><h4>Location</h4><p>Susan Road, Madina Town,<br />Faisalabad</p></div>
+          <div class="info-card"><div class="info-icon">&#128222;</div><h4>Call or WhatsApp</h4><p>+92 300 0000000<br />Front desk</p></div>
+          <div class="info-card"><div class="info-icon">&#9993;</div><h4>Email</h4><p>hello@cozycornercafe.com<br />events@cozycornercafe.com</p></div>
+          <div class="info-card"><div class="info-icon">&#128337;</div><h4>Hours</h4><p>Mon&ndash;Sat: 8 AM &ndash; 11 PM<br />Sun: 9 AM &ndash; 12 AM</p></div>
+        </div>
+        <div class="visit-note-card"><strong>How to order</strong><p>Browse the <a href="menu.html"><u>menu</u></a>, pick a table from the <a href="seating.html"><u>seating plan</u></a>, then call us or send the form. Walk-ins are always welcome.</p></div>
+      </div>
+    </div>
+    <div class="map-wrap"><iframe title="Cafe location map" src="https://www.google.com/maps?q=Susan+Road+Madina+Town+Faisalabad&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div><h4>The Cozy Corner Cafe</h4><p>Handcrafted coffee, fresh bakes and unhurried afternoons in the heart of Faisalabad.</p></div>
+      <div><h4>Explore</h4><p><a href="index.html">Home</a><br><a href="menu.html">Menu</a><br><a href="seating.html">Seating Plan</a><br><a href="contact.html">Contact</a></p></div>
+      <div><h4>Visit</h4><p>Susan Road, Madina Town, Faisalabad<br>Daily 8 AM &ndash; 12 AM</p></div>
+    </div>
+    <p class="copy">&copy; 2026 The Cozy Corner Cafe. All rights reserved.</p>
+  </footer>
+</body>
+</html>

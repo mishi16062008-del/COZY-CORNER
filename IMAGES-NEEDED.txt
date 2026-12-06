@@ -1,0 +1,41 @@
+REAL PHOTOS FOR THE MENU
+========================
+1. Go to unsplash.com or pexels.com (free to use).
+2. Search the words shown on the right, download a photo, and save it in the images/ folder
+   with EXACTLY the file name on the left (e.g. images/belgian-chocolate-fudge.jpg).
+3. Refresh the website. Any item with a .jpg now shows your real photo.
+   Items without one keep their illustration, so the site never looks broken.
+Tip: landscape photos, around 800 px wide, look best.
+
+almond-frangipane-croissant.jpg   <-  search: almond frangipane croissant
+belgian-chocolate-fudge.jpg   <-  search: belgian chocolate fudge
+belgian-dark-chocolate-shake.jpg   <-  search: belgian dark chocolate shake
+blueberry-danish.jpg   <-  search: blueberry danish
+blueberry-vanilla-shake.jpg   <-  search: blueberry vanilla shake
+caramel-macchiato.jpg   <-  search: caramel macchiato
+cinnamon-roll.jpg   <-  search: cinnamon roll
+classic-cappuccino.jpg   <-  search: classic cappuccino
+classic-red-velvet.jpg   <-  search: classic red velvet
+dark-mocha-espresso.jpg   <-  search: dark mocha espresso
+flat-white.jpg   <-  search: flat white
+french-butter-croissant.jpg   <-  search: french butter croissant
+garlic-cheese-roll.jpg   <-  search: garlic cheese roll
+hazelnut-americano.jpg   <-  search: hazelnut americano
+iced-caramel-latte.jpg   <-  search: iced caramel latte
+iced-vanilla-cold-brew.jpg   <-  search: iced vanilla cold brew
+lemon-blueberry-loaf.jpg   <-  search: lemon blueberry loaf
+lotus-biscoff-cheesecake.jpg   <-  search: lotus biscoff cheesecake
+mango-cream-shake.jpg   <-  search: mango cream shake
+nutella-hazelnut-ferrero.jpg   <-  search: nutella hazelnut ferrero
+oreo-cookie-crumble.jpg   <-  search: oreo cookie crumble
+pain-au-chocolat.jpg   <-  search: pain au chocolat
+pistachio-cream-croissant.jpg   <-  search: pistachio cream croissant
+pistachio-kunafa-shake.jpg   <-  search: pistachio kunafa shake
+pistachio-rose-cake.jpg   <-  search: pistachio rose cake
+salted-caramel-espresso-shake.jpg   <-  search: salted caramel espresso shake
+salted-caramel-hazelnut.jpg   <-  search: salted caramel hazelnut
+san-sebastian-burnt-cheesecake.jpg   <-  search: san sebastian burnt cheesecake
+signature-spanish-latte.jpg   <-  search: signature spanish latte
+smoked-chicken-and-cheese-croissant.jpg   <-  search: smoked chicken and cheese croissant
+strawberry-cheesecake-shake.jpg   <-  search: strawberry cheesecake shake
+tiramisu-slice.jpg   <-  search: tiramisu slice
